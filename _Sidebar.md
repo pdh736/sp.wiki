@@ -1,1 +1,1 @@
-sid bar
+side bar
